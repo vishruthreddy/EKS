@@ -10,7 +10,6 @@ provider "aws" {
 # -------------------------
 module "vpc" {
   source      = "./modules/vpc"
-  cluster_name = var.cluster_name
 
   create_vpc   = var.create_vpc
   vpc_id       = var.vpc_id
@@ -67,6 +66,7 @@ variable "region" {
   type        = string
   default     = "us-east-2"
 }
+
 
 variable "cluster_name" {
   description = "EKS cluster name"
