@@ -10,7 +10,8 @@ provider "aws" {
 # -------------------------
 module "vpc" {
   source      = "./modules/vpc"
-
+   
+  cluster_name = var.cluster_name
   create_vpc   = var.create_vpc
   vpc_id       = var.vpc_id
   subnet_ids   = var.subnet_ids
