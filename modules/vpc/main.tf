@@ -6,6 +6,11 @@ variable "create_vpc" {
   description = "Whether to create a new VPC"
 }
 
+variable "cluster_name" {
+  type        = string
+  description = "Name of the cluster for tagging resources"
+}
+
 variable "vpc_id" {
   description = "ID of the existing VPC to use if creation fails or not desired"
   type        = string
