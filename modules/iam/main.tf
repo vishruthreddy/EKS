@@ -1,6 +1,6 @@
 resource "aws_iam_role" "cluster_role" {
   count = var.create_iam_roles ? 1 : 0
-  name  = "myeksClusterRole1"
+  name  = "myeksClusterRole2"
 
   assume_role_policy = data.aws_iam_policy_document.eks_cluster_assume.json
 }
@@ -17,7 +17,7 @@ data "aws_iam_policy_document" "eks_cluster_assume" {
 
 resource "aws_iam_role" "node_role" {
   count = var.create_iam_roles ? 1 : 0
-  name  = "myeksNodeRole1"
+  name  = "myeksNodeRole2"
 
   assume_role_policy = data.aws_iam_policy_document.eks_node_assume.json
 }
